@@ -1,0 +1,1 @@
+{"model":{"vocab":{"h":0,"i":1,"hi":2,"Ġ":3,"Ġhi":4,"e":5,"l":6,"o":7,"lo":8},"merges":["h i","Ġ hi",["l","o"]]},"added_tokens":[{"id":9,"content":"<|im_start|>"},{"id":10,"content":"<|im_end|>"}]}

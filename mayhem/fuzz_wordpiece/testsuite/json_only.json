@@ -1,0 +1,1 @@
+{"normalizer":{"lowercase":true,"strip_accents":true,"handle_chinese_chars":true},"model":{"unk_token":"[UNK]","vocab":{"[UNK]":0,"hello":1,"world":2,"##s":3,",":4,"un":5,"##aff":6,"##able":7,"你":8}},"added_tokens":[{"id":9,"content":"[CLS]","special":true},{"id":10,"content":"[PAD]"}]}

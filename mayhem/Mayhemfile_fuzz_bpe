@@ -1,0 +1,9 @@
+project: savantenvs/mllm
+target: fuzz_bpe
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_bpe/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_bpe
+    libfuzzer: true
+    timeout: 5
